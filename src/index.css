@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-gray-300 antialiased;
+  }
+}
+
+/* Custom Scrollbar for the technical UI */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.2);
+}
+
+/* Scrollbar hide utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Markdown styling adjustments */
+.prose h1, .prose h2, .prose h3 {
+  @apply text-white font-bold tracking-tight mb-2 mt-4 first:mt-0;
+}
+
+.prose p {
+  @apply mb-3 last:mb-0;
+}
+
+.prose ul, .prose ol {
+  @apply pl-4 mb-3 space-y-1;
+}
+
+.prose li {
+  @apply list-disc marker:text-cyan-500;
+}
+
+.prose code {
+  @apply bg-black/40 px-1 py-0.5 rounded text-cyan-400 font-mono text-[0.9em];
+}
+
+.prose strong {
+  @apply text-white font-semibold;
+}
+
+.prose a {
+  @apply text-cyan-400 underline underline-offset-4 decoration-cyan-500/50 hover:text-cyan-300 hover:decoration-cyan-300 transition-all font-medium;
+}

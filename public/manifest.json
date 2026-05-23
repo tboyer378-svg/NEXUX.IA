@@ -1,0 +1,17 @@
+{
+  "name": "Nexus AI - Gaming Companion",
+  "short_name": "Nexus AI",
+  "description": "The ultimate AI-powered gaming assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#22d3ee",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6895/6895240.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
